@@ -1,6 +1,7 @@
 import React, { useState } from 'react'
 // import BookList from './components/BookList';
-import MyButton from './components/MyButton';
+// import MyButton from './components/MyButton';
+import Products from './components/Products';
 // Function must return single element
 //<> </>:fragement can be used to group multiple element
 // component: any js function returns HTML directly
@@ -33,10 +34,8 @@ import MyButton from './components/MyButton';
 export default function App() {
   return (
     <>
-    <MyButton/>
-    <MyButton/>
-    <MyButton/>
-    <MyButton/>
+    {/* <MyButton/> */}
+    <Products/>
     </>
   );
 }
